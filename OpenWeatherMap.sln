@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenWeatherMapWebService", "OpenWeatherMap\OpenWeatherMapWebService.csproj", "{FDD6E9DD-39C0-4067-9535-D1694B26529B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OpenWeatherMapApi", "OpenWeatherMapApi\OpenWeatherMapApi.csproj", "{11167AAA-5896-4CF0-8C01-1776B9330161}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FDD6E9DD-39C0-4067-9535-D1694B26529B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FDD6E9DD-39C0-4067-9535-D1694B26529B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FDD6E9DD-39C0-4067-9535-D1694B26529B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FDD6E9DD-39C0-4067-9535-D1694B26529B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{11167AAA-5896-4CF0-8C01-1776B9330161}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{11167AAA-5896-4CF0-8C01-1776B9330161}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{11167AAA-5896-4CF0-8C01-1776B9330161}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{11167AAA-5896-4CF0-8C01-1776B9330161}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {06D6E132-5CFD-44DF-B11E-01D286B0D505}
+	EndGlobalSection
+EndGlobal
